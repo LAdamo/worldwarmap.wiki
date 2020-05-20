@@ -1,4 +1,4 @@
-**Wiki Entry #2- Pre-help progress report **
+**Wiki Entry #2: Pre-help progress report**
 
 In this entry, I will detail all of what was achieved BEFORE I asked for help from Mr. Hoel pertaining to my "if" functions. Note, at this current time, I am behind on my entries, but I will supplement this and upload the post-help progress report within the next few days. 
 
