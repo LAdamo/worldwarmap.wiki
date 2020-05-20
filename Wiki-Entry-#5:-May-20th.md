@@ -2,9 +2,9 @@ Wiki Entry #5: Action plan
 
 In this current stage, I have, for the most part, completed the functions required to change sources with the slider... now comes time for the sources to be created. As of now, this includes: 
 
-**- Coloring and labeling 71 maps: **One for each month of the war between September 1939 and May 1945. This will be done in MS paint, and each map will be colour coded to show territorial possessions, and the battles of that month will be marked with a number. A key will be included to specify which colours represent which powers. If push comes to shove, I will reduce the slider to bimonthly increments, halving the amount of maps needed to be drawn... but that's not ideal as more detail is optimal.  
+**- Coloring and labeling 71 maps:** One for each month of the war between September 1939 and May 1945. This will be done in MS paint, and each map will be colour coded to show territorial possessions, and the battles of that month will be marked with a number. A key will be included to specify which colours represent which powers. If push comes to shove, I will reduce the slider to bimonthly increments, halving the amount of maps needed to be drawn... but that's not ideal as more detail is optimal.  
 
-**- Curating event timeline: **Gathering events for the timeline will be done through online research. This will mainly include the battles of each month. Relevant events have already been recorded, as I've been reading an FDR biography throughout the course of the year and taken notes. Below is an image of my current events list (as of May 20th; I'm currently in September 1944): ![](https://github.com/LAdamo/worldwarmap/blob/master/booknotes.png)   
+**- Curating event timeline:** Gathering events for the timeline will be done through online research. This will mainly include the battles of each month. Relevant events have already been recorded, as I've been reading an FDR biography throughout the course of the year and taken notes. Below is an image of my current events list (as of May 20th; I'm currently in September 1944): ![](https://github.com/LAdamo/worldwarmap/blob/master/booknotes.png)   
 
 **- Creating 71 casualty graphs**
 
