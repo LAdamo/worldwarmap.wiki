@@ -6,7 +6,7 @@ In this current stage, I have, for the most part, completed the functions requir
 
 **- Curating event timeline: **Gathering events for the timeline will be done through online research. This will mainly include the battles of each month. Relevant events have already been recorded, as I've been reading an FDR biography throughout the course of the year and taken notes. Below is an image of my current events list (as of May 20th; I'm currently in September 1944): ![](https://github.com/LAdamo/worldwarmap/blob/master/booknotes.png)   
 
-**- Creating 71 casualty graphs **
+**- Creating 71 casualty graphs**
 
 **- Left side div** containing buttons will have to have every button set to a specific battle. This means that each button will change the source link to it's respective battle, which isn't hard to code on an individual level... but will be extremely tedious, time consuming work.  
 
