@@ -1,4 +1,4 @@
-Wiki Entry #5: Action plan
+**Wiki Entry #5: Action plan**
 
 In this current stage, I have, for the most part, completed the functions required to change sources with the slider... now comes time for the sources to be created. As of now, this includes: 
 
