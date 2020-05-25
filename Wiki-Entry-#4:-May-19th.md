@@ -1,4 +1,4 @@
-Wiki Entry #5: Source switching with slider achieved!
+**Wiki Entry #4: Source switching with slider achieved!**
 
 After Mr. Hoel's  help, I was able to create "if" statements that allow page customization based on the position of the slider. 
 
