@@ -1,4 +1,4 @@
-Wiki Entry #6: End of Saturday Progress Report
+**Wiki Entry #6: End of Saturday Progress Report**
 
 This Saturday generally went well. I was mostly bogged down by the two other assignments on Friday and Saturday afternoon, but I was able to get a lot done today. In saying that, I've ran into some major issues with code and I've realized coming to a compromise in what I produce is the only way to go. Here's how it went: 
 
